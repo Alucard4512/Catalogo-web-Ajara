@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Catálogo de productos de Comercializadora Ajara."
+    >
+
+    <title>Catálogo | Comercializadora Ajara</title>
+
+    <!-- Fuentes -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Iconos -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos generales -->
+    <link rel="stylesheet" href="Css/Style1.css">
+
+    <!-- Estilos exclusivos del catálogo -->
+    <link rel="stylesheet" href="Css/Style2.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="header__container container">
+
+            <a
+                class="logo"
+                href="/"
+                aria-label="Ir al inicio"
+            >
+                <img
+                    class="logo__image"
+                    src="img/Logo.png"
+                    alt="Logo de Comercializadora Ajara"
+                >
+
+                <span class="logo__text">
+                    Ajara
+                </span>
+            </a>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="mainNavigation"
+                aria-expanded="false"
+            >
+                <span class="material-symbols-rounded">
+                    menu
+                </span>
+            </button>
+
+            <nav
+                class="navigation"
+                id="mainNavigation"
+                aria-label="Navegación principal"
+            >
+                <ul class="navigation__list">
+
+                    <li>
+                        <a
+                            class="navigation__link"
+                            href="/"
+                        >
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="navigation__link navigation__link--active"
+                            href="/catalogo"
+                        >
+                            Productos
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="catalog-hero">
+
+            <div class="container">
+
+                <p class="section-label">
+                    Comercializadora Ajara
+                </p>
+
+                <h1>
+                    Nuestro catálogo
+                </h1>
+
+                <p>
+                    Selecciona el producto que te interese y consulta
+                    directamente con nosotros por WhatsApp.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+
+        <section class="catalog">
+
+            <div class="container">
+
+                <div class="catalog__heading">
+
+                    <p class="section-label">
+                        Productos
+                    </p>
+
+                    <h2 class="section-title">
+                        Conoce nuestros productos
+                    </h2>
+
+                </div>
+
+                <!--
+                    Este contenedor se llena automáticamente
+                    con los productos disponibles en MySQL.
+                -->
+
+                <div
+                    class="catalog__grid"
+                    id="catalog-grid"
+                >
+                    <p class="catalog__loading">
+                        Cargando productos...
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOLICITAR CATÁLOGO -->
+
+        <section
+            class="contact-cta section"
+            id="contacto"
+        >
+
+            <div class="contact-cta__container container">
+
+                <div>
+
+                    <h2 class="contact-cta__title">
+                        ¿Quieres conocer nuestro catálogo completo?
+                    </h2>
+
+                    <p class="contact-cta__description">
+                        Revisa todos nuestros productos en un solo documento
+                        y contáctanos si tienes cualquier consulta.
+                    </p>
+
+                </div>
+
+                <a
+                    class="button button--light whatsapp-link"
+                    href="#"
+                    data-message="Hola, revisé el catálogo web y me gustaría solicitar el catálogo completo de Comercializadora Ajara en formato PDF."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="material-symbols-rounded">
+                        description
+                    </span>
+
+                    Solicitar catálogo
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer__container container">
+
+            <div>
+
+                <a
+                    class="logo"
+                    href="/"
+                >
+                    <img
+                        class="logo__image"
+                        src="img/Logo.png"
+                        alt="Logo de Comercializadora Ajara"
+                    >
+
+                    <span class="logo__text">
+                        Ajara
+                    </span>
+                </a>
+
+                <p class="footer__description">
+                    Productos seleccionados, atención cercana y
+                    comunicación directa con nuestros clientes.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3 class="footer__title">
+                    Contacto
+                </h3>
+
+                <ul class="footer__contact-list">
+
+                    <li>
+                        <span class="material-symbols-rounded">
+                            phone
+                        </span>
+
+                        <a
+                            class="whatsapp-link"
+                            href="#"
+                            data-message="Hola, quisiera comunicarme con Comercializadora Ajara."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            +56 9 7994 7585
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="material-symbols-rounded">
+                            mail
+                        </span>
+
+                        <a href="mailto:contacto@ajara.cl">
+                            contacto@ajara.cl
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="material-symbols-rounded">
+                            location_on
+                        </span>
+
+                        <span>
+                            Santiago, Chile
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer__bottom">
+
+            <div class="footer__bottom-container container">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    Comercializadora Ajara.
+                </p>
+
+                <a href="#">
+                    Volver arriba
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+
+    <a
+        class="floating-whatsapp whatsapp-link"
+        href="#"
+        data-message="Hola, quisiera conocer los productos de Comercializadora Ajara."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+    >
+        <span class="material-symbols-rounded">
+            chat
+        </span>
+
+        <span class="floating-whatsapp__text">
+            WhatsApp
+        </span>
+    </a>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+
+    <button
+        class="scroll-top"
+        id="scrollTopButton"
+        type="button"
+        aria-label="Volver arriba"
+    >
+        <span class="material-symbols-rounded">
+            arrow_upward
+        </span>
+    </button>
+
+    <script src="Js/app.js"></script>
+
+</body>
+
+</html>

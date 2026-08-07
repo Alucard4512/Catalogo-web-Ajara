@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Panel de administración | Ajara</title>
+
+    <link rel="stylesheet" href="Css/Style1.css">
+</head>
+
+<body>
+
+    <main class="admin">
+
+        <div class="container">
+
+            <div class="admin__header">
+                <div>
+                    <p>Panel de administración</p>
+                    <h1>Productos</h1>
+                </div>
+
+                <button
+                    class="admin__button"
+                    id="newProductButton"
+                    type="button">
+                    + Nuevo producto
+                </button>
+            </div>
+
+        <section class="admin-form" id="productFormContainer">
+
+    <h2>Agregar producto</h2>
+
+    <form id="productForm">
+
+        <label for="productName">Nombre</label>
+        <input
+            type="text"
+            id="productName"
+            name="nombre"
+            required
+        >
+
+        <label for="productDescription">Descripción</label>
+        <textarea
+            id="productDescription"
+            name="descripcion"
+            rows="4"
+        ></textarea>
+
+        <label for="productImage">Nombre de la imagen</label>
+        <input
+            type="text"
+            id="productImage"
+            name="imagen"
+            placeholder="ejemplo.png"
+            required
+        >
+
+        <label class="admin-checkbox">
+            <input
+                type="checkbox"
+                id="productActive"
+                name="activo"
+                checked
+            >
+            Producto visible en el catálogo
+        </label>
+
+        <div class="admin-form__actions">
+            <button type="submit" class="admin__button">
+                Guardar producto
+            </button>
+
+            <button
+                type="button"
+                id="cancelProductButton"
+                class="admin__button admin__button--secondary"
+            >
+                Cancelar
+            </button>
+        </div>
+
+    </form>
+
+</section>
+
+
+
+            <div class="admin__table-container">
+
+                <table class="admin-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Imagen</th>
+                            <th>Producto</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminProducts">
+                        <!-- Los productos se cargarán desde MySQL -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="Js/admin.js"></script>
+
+</body>
+
+</html>
