@@ -3,7 +3,7 @@ const mysql = require("mysql2");
 const conexion = mysql.createPool({
     host: "localhost",
     user: "root",
-    password: "root",
+    password: "****",
     database: "catalogo_ajara",
     waitForConnections: true,
     connectionLimit: 10,
