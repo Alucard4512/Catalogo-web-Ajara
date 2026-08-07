@@ -102,13 +102,12 @@
 .catalog-card img {
     display: block;
     width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center top;
-    background: var(--crema-oscuro);
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background: #fff;
+    padding: 15px;
     transition: transform 0.35s ease;
 }
-
 .catalog-card:hover img {
     transform: scale(1.03);
 }
